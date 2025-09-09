@@ -1,0 +1,16 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "Archean Sanctum",
+  "outputfilename": "archean-sanctum",
+  "identifier": "com.christianoconnor.archeansanctum",
+  "version": "1.0.0",
+  "description": "A fully client-side Bitcoin wallet",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "Christian O'Connor",
+    "email": "warpanomaly@gmail.com"
+  }
+}
